@@ -1,0 +1,223 @@
+===========================
+CTF SOLVING RESOURCES
+===========================
+
+ENCODING / DECODING
+-------------------
+CyberChef
+https://gchq.github.io/CyberChef
+
+dCode
+https://www.dcode.fr
+
+Base64 Guru
+https://base64.guru
+
+RapidTables ASCII Table
+https://www.rapidtables.com/code/text/ascii-table.html
+
+
+HASH CRACKING
+-------------
+CrackStation
+https://crackstation.net
+
+Hashes.com
+https://hashes.com/en/decrypt/hash
+
+MD5Hashing
+https://md5hashing.net
+
+
+WEB EXPLOITATION
+----------------
+PayloadsAllTheThings
+https://swisskyrepo.github.io/PayloadsAllTheThings
+
+HackTricks
+https://book.hacktricks.wiki
+
+PortSwigger Web Security Academy
+https://portswigger.net/web-security
+
+
+LINUX PRIVILEGE ESCALATION
+--------------------------
+GTFOBins
+https://gtfobins.github.io
+
+LOLBAS Project
+https://lolbas-project.github.io
+
+
+REVERSE ENGINEERING
+-------------------
+Dogbolt
+https://dogbolt.org
+
+Compiler Explorer (Godbolt)
+https://godbolt.org
+
+ROP Emporium
+https://ropemporium.com
+
+
+BINARY EXPLOITATION
+-------------------
+Pwntools Documentation
+https://docs.pwntools.com
+
+Shell-Storm
+https://shell-storm.org
+
+Exploit Database
+https://www.exploit-db.com
+
+
+FORENSICS
+----------
+Aperi'Solve
+https://www.aperisolve.com
+
+StegOnline
+https://stegonline.georgeom.net
+
+ExifTool Documentation
+https://exiftool.org
+
+
+OSINT
+-----
+Google Lens
+https://lens.google.com
+
+Wayback Machine
+https://web.archive.org
+
+Shodan
+https://www.shodan.io
+
+Censys
+https://search.censys.io
+
+
+CRYPTOGRAPHY
+------------
+FactorDB
+http://factordb.com
+
+Alpertron Integer Factorization Calculator
+https://www.alpertron.com.ar/ECM.HTM
+
+CryptoHack
+https://cryptohack.org
+
+
+WORDLISTS AND PAYLOADS
+----------------------
+SecLists
+https://github.com/danielmiessler/SecLists
+
+PayloadsAllTheThings
+https://swisskyrepo.github.io/PayloadsAllTheThings
+
+
+CHEATSHEETS AND REFERENCES
+--------------------------
+HackTricks
+https://book.hacktricks.wiki
+
+PortSwigger Web Security Academy
+https://portswigger.net/web-security
+
+Pwntools Documentation
+https://docs.pwntools.com
+
+GTFOBins
+https://gtfobins.github.io
+
+LOLBAS Project
+https://lolbas-project.github.io
+
+
+WRITEUPS
+---------
+CTFtime Writeups
+https://ctftime.org/writeups
+
+CTF Wiki
+https://ctf-wiki.org
+
+HackMD
+https://hackmd.io
+
+GitHub Search
+https://github.com/search
+
+Medium
+https://medium.com
+
+
+USEFUL SEARCH QUERIES
+---------------------
+site:github.com "challenge name"
+site:ctftime.org "challenge name"
+site:hackmd.io "challenge name"
+site:medium.com "challenge name"
+
+
+TOP 10 MUST-HAVE WEBSITES
+-------------------------
+1. CyberChef
+2. dCode
+3. HackTricks
+4. PayloadsAllTheThings
+5. GTFOBins
+6. PortSwigger Web Security Academy
+7. Dogbolt
+8. CrackStation
+9. Shodan
+10. FactorDB
+
+
+BONUS TOOLS
+------------
+Regex101
+https://regex101.com
+
+CyberChef Magic
+https://gchq.github.io/CyberChef
+
+URL Encoder/Decoder
+https://www.urlencoder.org
+
+JWT.io
+https://jwt.io
+
+Crontab Guru
+https://crontab.guru
+
+HexEd.it
+https://hexed.it
+
+Online Disassembler
+https://onlinedisassembler.com
+
+ASCIIFlow
+https://asciiflow.com
+
+QRazyBox
+https://merri.cx/qrazybox
+
+Decompiler Explorer
+https://dogbolt.org
+
+JSNice
+https://www.jsnice.org
+
+Wireshark Display Filter Reference
+https://www.wireshark.org/docs/dfref
+
+===========================
+HAPPY HACKING!
+===========================
